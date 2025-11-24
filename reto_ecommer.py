@@ -79,3 +79,5 @@ print("Venta 105:", ventas[4]["cliente"], "compró", ventas[4]["cantidad"], prod
 
 ingreso_total = total_101 + total_102 + total_103 + total_104 + total_105
 print("Ingreso total:", ingreso_total)
+
+#Patricia Salas 
